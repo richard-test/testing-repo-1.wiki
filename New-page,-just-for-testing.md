@@ -2,4 +2,6 @@ New page
 
 ## Header
 
-Some content added
+Some content added.
+
+And another content.
